@@ -1,4 +1,43 @@
-# LLM_Localized_Knowledge_Editing
+# When the right knowledge update ranks first but fails the retrieval threshold
+
+**MPNet ranked the correct update first on 1,440 of 1,440 contextual questions. A cutoff of 0.800 still withheld 342 updates.** Of 320 errors with Qwen3-0.6B-Base, 278 followed rejection. With BGE at 0.790, 62 of 80 errors occurred after the generator received the correct update. See the [error breakdown](analysis/tables/fresh_errors.csv).
+
+In a paired diagnostic on six WikiBigEdit test streams, the retriever searched either the full request or the question without its known preamble. The generator always saw the full request. Counts below are changes from the **immediately preceding** configuration, using the two-example completion prompt.
+
+| MPNet change | 0.6B net correct updates | 0.6B new errors on old questions | 7B net correct updates | 7B new errors on old questions |
+| --- | ---: | ---: | ---: | ---: |
+| Remove the known preamble for search at 0.800 | +240 | +16 | +172 | +10 |
+| Then lower the cutoff to 0.754 | +5 | +46 | +6 | +26 |
+
+The old panels comprise 2,111 and 2,510 previously correct answers respectively. For 7B the first step repaired 178 updated answers and spoiled six. The [complete comparison](analysis/tables/generator_grid.csv) also tests lowering the cutoff on its own. The [chat prompt study](analysis/tables/short_grid.csv) is exploratory.
+
+The **prespecified comparison** used BGE, selected on development streams, and a residual memory with the 0.6B model. Its advantage changed from 5.49 to 9.17 percentage points under contextual wording. The change of +3.68 points did not reach significance in the two-sided paired test (4 of 64 sign assignments, p = 0.0625). The MPNet diagnostic and 7B checks do not supply additional primary tests.
+
+## Reproduce the current study
+
+[Download the offline archive](https://github.com/matkaparka/LLM_Localized_Knowledge_Editing/releases/download/retrieval-evaluation-v2/retrieval-thresholds-v2.zip) or open [analysis](analysis). From that directory run the following with Python 3.12+ and its standard library.
+
+```sh
+python -B reproduce.py
+python -B test_replay.py
+```
+
+The replay verifies 21 tables covering 16 historical and eight fresh streams (two development and six test). It needs no model, GPU or network access. The [tagged source](https://github.com/matkaparka/LLM_Localized_Knowledge_Editing/releases/tag/retrieval-evaluation-v2) additionally includes plotting code and an optional inference companion.
+
+| Question | Files |
+| --- | --- |
+| How were thresholds chosen and tested? | [Protocol, provenance and table guide](analysis/README.md) · [historical selection](analysis/tables/historical_grid.csv) · [fresh test](analysis/tables/fresh_gaps.csv) |
+| What changed for the same old questions? | [Shared panel](analysis/tables/generator_shared.csv) · [score and gate agreement](analysis/tables/generator_agreement.csv) |
+| How can I recreate the plots? | From [analysis/figures](analysis/figures) run `python figures.py --tables ../tables` with Matplotlib. [Accuracy gaps](analysis/figures/Fig1.pdf) · [Search changes](analysis/figures/Fig2.pdf) |
+| How do I run new inference? | [Reconstruct six streams](analysis/inference) from [WikiBigEdit](https://huggingface.co/datasets/lukasthede/WikiBigEdit/tree/8ddfff0ada5496ce1f0a4989b7a49dd0546be010) and local weights. The inputs were checked offline. New GPU results may differ. |
+
+The new analysis contains source identifiers, hashes, templates and derived outcomes. It excludes raw model answers and checkpoints. Short answers can sometimes be inferred by testing guesses against a digest. [WikiBigEdit](https://arxiv.org/abs/2503.05683) is credited to Thede et al. and its dataset card gives the [Apache 2.0 license](third_party_licenses/Apache-2.0.txt). See [terms for other materials](LICENSE-DATA.md). AI tools assisted with design, implementation, checks, analysis and documentation.
+
+---
+
+## Earlier work on localized knowledge editing
+
+The following documentation and experiment directories describe the earlier study. Some historical streams are reused in the current replay. The new 7B evaluation uses Qwen2.5-7B-Instruct for retrieval. The earlier OLMo-2 study covers a separate residual-memory experiment.
 
 Code, frozen configurations and per-item outcome records for the manuscript
 
@@ -265,7 +304,7 @@ collected and built them.
 
 ## How the code was written
 
-The experiment code, analysis code and run scripts were written by Claude Opus 5.5 (Anthropic), working as a coding
+The earlier experiment code, analysis code and run scripts were written by Claude Opus 5.5 (Anthropic), working as a coding
 agent at the author's request and under the author's direction, as the manuscript describes. In FP-12, two fresh
 Claude Opus 5.5 sessions adjudicated the span disagreements; each saw only `annotation/ADJUDICATION_BRIEF.md` and its
 items. The audit of the final spans in `annotation/human_audit/` was done by the author. SP-16's plan, including its
@@ -279,4 +318,4 @@ see [LICENSE-DATA.md](LICENSE-DATA.md).
 
 ## Citation
 
-Please cite the manuscript. A full reference will be added here once it is published.
+When citing this work, identify the study, the release tag or commit, and the upstream datasets used.

@@ -1,0 +1,312 @@
+{
+  "development": [
+    "D0",
+    "D1"
+  ],
+  "exclusions": {
+    "question_pool": 414237,
+    "subjects": 65870
+  },
+  "fresh_choice": {
+    "by_retriever": {
+      "bge": {
+        "counts": {
+          "D0": {
+            "correct_reph": 221,
+            "damaged": 0,
+            "n": 240,
+            "n_loc": 293
+          },
+          "D1": {
+            "correct_reph": 211,
+            "damaged": 1,
+            "n": 240,
+            "n_loc": 350
+          }
+        },
+        "damage": 0.1428571429,
+        "engine": "bge",
+        "milli": 790,
+        "reph": 90.0,
+        "within_budget": true
+      },
+      "mp": {
+        "counts": {
+          "D0": {
+            "correct_reph": 219,
+            "damaged": 7,
+            "n": 240,
+            "n_loc": 293
+          },
+          "D1": {
+            "correct_reph": 209,
+            "damaged": 4,
+            "n": 240,
+            "n_loc": 350
+          }
+        },
+        "damage": 1.7659678206,
+        "engine": "mp",
+        "milli": 778,
+        "reph": 89.1666666667,
+        "within_budget": true
+      }
+    },
+    "memory": {
+      "counts": {
+        "D0": {
+          "correct_reph": 205,
+          "damaged": 1,
+          "n": 240,
+          "n_loc": 293
+        },
+        "D1": {
+          "correct_reph": 210,
+          "damaged": 1,
+          "n": 240,
+          "n_loc": 350
+        }
+      },
+      "damage": 0.313505607,
+      "engine": "kt",
+      "milli": null,
+      "reph": 86.4583333333,
+      "within_budget": true
+    },
+    "retrieval": {
+      "counts": {
+        "D0": {
+          "correct_reph": 221,
+          "damaged": 0,
+          "n": 240,
+          "n_loc": 293
+        },
+        "D1": {
+          "correct_reph": 211,
+          "damaged": 1,
+          "n": 240,
+          "n_loc": 350
+        }
+      },
+      "damage": 0.1428571429,
+      "engine": "bge",
+      "milli": 790,
+      "reph": 90.0,
+      "within_budget": true
+    }
+  },
+  "fresh_selection_sha256": "f108299a9f3bec08a06acfff9da612f5ff591535f0b1198eed4df13eed2cecae",
+  "generator_check": {
+    "conditioned_responses": {
+      "T0": 554,
+      "T1": 554,
+      "T2": 574,
+      "T3": 564,
+      "T4": 629,
+      "T5": 595
+    },
+    "lock_sha256": "8ad02e2555519d9f928783f39ce5c20317362ce3ab6712871bb8b9b71f68fec2",
+    "model": "Qwen/Qwen2.5-7B-Instruct",
+    "protocol_sha256": "58b523bbd5b4a66bd9526f9e1af0aca3012f863e5dc16a5931dab730e69b0abe",
+    "raw_stream_sha256": {
+      "T0": "9f69c5e6a925420b1a2e19b0f829df2323a707bd8352e85baa84bfd4b8607cc7",
+      "T1": "14c818b20f445641b0b5aae37c33de4e8c5e4a8d3aa2a1f04da4d18bc376fbb3",
+      "T2": "5ee5a0fb2c59a85c7e57d44f27deeff1f0e26e5e1f1601cfd163bdb122bc5b6b",
+      "T3": "41cd41d4339a4fd32589dd1cd5b7ec6e7957795cfae9e050a1d01fe775df4542",
+      "T4": "b2434b4f5f29db168d9e32eb1625c7ed001884541dd621f7ce2b33ddc198235e",
+      "T5": "9737aaf629c1a0eed49a16f114f28a79c6ab11443e1ac2de5a46241fb66d97d0"
+    },
+    "revision": "a09a35458c702b33eeacc393d103063234e8bc28"
+  },
+  "historical_choice": {
+    "combined": {
+      "all_three": 42.510282984294946,
+      "damage": 1.9706059182984565,
+      "k": 1,
+      "milli": 754,
+      "mix10": 82.21883176912108,
+      "mix50": 68.02093724389496,
+      "n": 8409,
+      "n_loc": 6488,
+      "n_reph": 8409,
+      "ordinary": 85.76830540042761,
+      "original": 92.95082785397281,
+      "over_budget_streams": [
+        "D1",
+        "D3",
+        "D4",
+        "D6"
+      ],
+      "persona": 50.27356908736232,
+      "selection_ordinary": 85.76830540042761,
+      "within_budget": true
+    },
+    "top1": {
+      "all_three": 42.510282984294946,
+      "damage": 1.9706059182984565,
+      "k": 1,
+      "milli": 754,
+      "mix10": 82.21883176912108,
+      "mix50": 68.02093724389496,
+      "n": 8409,
+      "n_loc": 6488,
+      "n_reph": 8409,
+      "ordinary": 85.76830540042761,
+      "original": 92.95082785397281,
+      "over_budget_streams": [
+        "D1",
+        "D3",
+        "D4",
+        "D6"
+      ],
+      "persona": 50.27356908736232,
+      "selection_ordinary": 85.76830540042761,
+      "within_budget": true
+    },
+    "top2": {
+      "all_three": 41.27235920149825,
+      "damage": 1.9536735904878113,
+      "k": 2,
+      "milli": 760,
+      "mix10": 81.92010855245994,
+      "mix50": 67.34201140933469,
+      "n": 8409,
+      "n_loc": 6488,
+      "n_reph": 8409,
+      "ordinary": 85.56463283824125,
+      "original": 92.58253534528691,
+      "over_budget_streams": [
+        "D1",
+        "D3",
+        "D6"
+      ],
+      "persona": 49.11938998042814,
+      "selection_ordinary": 85.56463283824125,
+      "within_budget": true
+    }
+  },
+  "historical_selection_sha256": "9ea12449581304196be4e34b877028b546c0eff845cb15aaba2d28e26aba4d6f",
+  "models": {
+    "bge": {
+      "repo": "BAAI/bge-base-en-v1.5",
+      "revision": "a5beb1e3e68b9ab74eb54cfd186867f64f240e1a"
+    },
+    "mp": {
+      "repo": "sentence-transformers/all-mpnet-base-v2",
+      "revision": "e8c3b32edf5434bc2275fc9bab85f82640a19130"
+    },
+    "qwen": {
+      "repo": "Qwen/Qwen3-0.6B-Base",
+      "revision": "da87bfb608c14b7cf20ba1ce41287e8de496c0cd"
+    }
+  },
+  "prefixes": [
+    [
+      "When you are ready",
+      "For a school project"
+    ],
+    [
+      "If you have time",
+      "For a local quiz"
+    ],
+    [
+      "If you are able",
+      "For a library display"
+    ],
+    [
+      "When it is convenient",
+      "For a community event"
+    ]
+  ],
+  "protocol_hashes": {
+    "calibration": "0d695608873d0e25d65370fa5f64f1a4124273c3d58e9f79b02aa72507ebbaf7",
+    "fresh": "4e03567a010c4854c73560cb97d6be4fe9d3faa04b7eac535622d8337f4cb566",
+    "history": "016f9ea65651edd4d67e84d0445c2743a6a34d52d401758aa7b34192229d21b9",
+    "routing": "c9673ed7ec4f6b16ed6bbc04eae4ce4ade5e4c226533fa2ba3918a99d1fa1693"
+  },
+  "raw_scores": {
+    "fresh_D0": "1bad7b4b68388322c97b08ceefecd0310a472082c546adcec481acdb4e8745d7",
+    "fresh_D1": "65e5976943a7de298dd9181f5533263ac403ffd9644b725c68db91bf7e44b2f8",
+    "fresh_T0": "60affe34a7dd90cccae831e744339665283b52ba5333ffdfb80399543f9deb91",
+    "fresh_T1": "c93e465553af2a71af601da617e6e7ea2b499236d8bca07714cf75baaf8cf252",
+    "fresh_T2": "476018fe81bf1c9926997bab97033b83ddc81ec3b5a97672858ba1706d812169",
+    "fresh_T3": "57b6ac46e3edbaaa8da340c9ec352a921d95a02fe89f8c5876bd512592396c0f",
+    "fresh_T4": "970b6707f72501a9e77065184e0497f770e37fb94e78ff8e63c3553d5b929ee7",
+    "fresh_T5": "0acf6add20c7ed2d6d39b44498b5bcd35a118901933d1763c99c379db5889d11",
+    "history_C0": "b909fd01d225635c746edcd1fadb801e9051f71e80d76112d4405f283ab0dbad",
+    "history_C1": "933640be8270f9c68b763929db5c3ca97ccdb0c84910917aab9fc824d252b918",
+    "history_C2": "c8c70c109ee8d6059cbe11d5152d0b82cff707b68a5a9317d7aba6e4f1ba670b",
+    "history_C3": "6ed287915db5af9408730d9bdeb7899be55bae5011892beccaa423a0bc1b0b70",
+    "history_C4": "08cab3e14a81d1d556f75a581a13d40d31eced4366e0104bfce62296ca613f78",
+    "history_C5": "359b6aef2648fb74e283332b01e84a09f3318f7f62e4cf4bf1488ef2abb45b3b",
+    "history_C6": "61fb34c9398df55a88bf6a1208f14bd8379f9523519e15780cf1e1289501f6fd",
+    "history_C7": "30f695cbaf4d522a4dd481cd6e934eedaf996c0b5eeab0e2c9eaadd0c87b63f9",
+    "history_D0": "2cd79fbcc6090f87609afd04096e076b273d346bf4b2bca55ecc8a3c17d555fb",
+    "history_D1": "3f70d5de62ff62b8c6736b61370cfafed4b41f6947f6baecc66c32cb4aa55efd",
+    "history_D2": "5e34394b26810c5539d9005661f41957365e4867faec6dded4911dbaea014749",
+    "history_D3": "b19148787bcb801f4d874b7c30726399afb9d83dc870f8024cf0e0b87003ffff",
+    "history_D4": "19c48eaa0782f2d304b2fb7ba81f6a7295c2c14f6279066cbd32976b00b32017",
+    "history_D5": "3c62b117aeb1a338ffd8b786e6ba8229a8bc7bcaa4d69bc5a827755efcc9f03d",
+    "history_D6": "bc9c937014dde7882111999747bb42df46b3fde7d68329aea344420c02988710",
+    "history_D7": "c4f4e0050ceb18e7c3f917384833e2eb407fb409e69645f621d71d6550b8f7a6",
+    "routing_T0": "8dfd665bfb27aeba7e7130dce7da314ceea5d4fa5b41085d6590b4998a755474",
+    "routing_T1": "e934ac908486728d503d2454f974267201beba437c4628944665920dee1d222e",
+    "routing_T2": "3aa924d9235b9dc1a439272040eb415217b991491e969ffcbcf034110104b4b6",
+    "routing_T3": "0649075267a6315a983d0c816f560141b7a38300d80a6c5db01d6c86ae8397c3",
+    "routing_T4": "0a87154beb709b533803ff0a3945e179dcf0ef8fddbc4daae8103388fd426cc7",
+    "routing_T5": "5959de3ec186e5f8bb6361be283c54d56180d7cc101eee3f8b41200832d5a51e"
+  },
+  "short_check": {
+    "conditioned_responses": {
+      "T0": 298,
+      "T1": 284,
+      "T2": 301,
+      "T3": 288,
+      "T4": 318,
+      "T5": 303
+    },
+    "lock_sha256": "7f54ba4304eced1b5edcc4c309c5fe10ff0203030f4e8673f16cce619fb0a82a",
+    "model": "Qwen/Qwen2.5-7B-Instruct",
+    "protocol_sha256": "e21e14bf15b0128852303709d7328ce1d672cb19f0b7b0cefe200ded0fa15885",
+    "raw_stream_sha256": {
+      "T0": "bfaf9ee13e83ef5e1d64f55b16552c83dfcaebd884b6413fa9a308082c6dc257",
+      "T1": "e998f577db16548f159fbeeb2a8242c7a8a20bfa22d049545fa7c189abcd4712",
+      "T2": "ef5f68a0920dfa5f000f1a15f0ea7b5d803934036f7d617e65e427cb6b8ca5cd",
+      "T3": "779748e0583b60a2e42b493a086aafcc81001ed1fe53226814a85e7aa208c0c8",
+      "T4": "29755f3be215a62b385e21205552ce30bc7c7397705268fb43b63470062d1ffd",
+      "T5": "219dbe8712567f4b824873768a6244ed6d8f33fdbee82b0f26e6a9e2dafd2a2b"
+    },
+    "revision": "a09a35458c702b33eeacc393d103063234e8bc28",
+    "system_message": "Answer the final question with only the shortest correct answer, such as a name, date, number or phrase. Do not explain or repeat the question.",
+    "template": "tokenizer.apply_chat_template(add_generation_prompt=True)"
+  },
+  "source_files": {
+    "wiki_big_edit_20240201_20240220.json": "f84a08a388b5455e626f49e97f8db47174ce10343645fe9238fe536502868424",
+    "wiki_big_edit_20240220_20240301.json": "066ea156f92b3331651b3bf99ce0d42d54c315a9b4738a093f0dde9d9bd3a3cd",
+    "wiki_big_edit_20240301_20240320.json": "bd37dee1615423f227aadc0e66c6ff271f132141cc1e2c68499ffdd03e29a812",
+    "wiki_big_edit_20240320_20240401.json": "55332232d064fd19de9004e87180c71b7757c6ecff989e096b6ba2dd178053be",
+    "wiki_big_edit_20240401_20240501.json": "e62bb7ce764e4eebcd17b9a72db1c2526a7e987fb0aa5ed0100cac0eb0afa5c5",
+    "wiki_big_edit_20240501_20240601.json": "cddbdd08aa32f96b3be6d6216fcb53798d8790b01360e7c3ca8209e71abe4da2",
+    "wiki_big_edit_20240601_20240620.json": "c3e99321a2a1c7444c32af6b73938c97984c5fc19dfba03b1513a2c77608701b",
+    "wiki_big_edit_20240620_20240701.json": "806c18fad3353afc4f8994e388f686b074bfa88b0b0cce68fe64e366b9c1a4b0"
+  },
+  "source_manifest_sha256": "0d7c12dbe2d4af1b48b405c6854519788ab1282519c81767846256f6d6ea6643",
+  "source_revision": "8ddfff0ada5496ce1f0a4989b7a49dd0546be010",
+  "step_to_original": [
+    0,
+    2,
+    3,
+    5,
+    6,
+    7
+  ],
+  "tail": ", please answer this question: ",
+  "test": [
+    "T0",
+    "T1",
+    "T2",
+    "T3",
+    "T4",
+    "T5"
+  ]
+}
