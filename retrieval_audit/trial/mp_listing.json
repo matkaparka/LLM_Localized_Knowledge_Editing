@@ -1,0 +1,76 @@
+{
+  "repo": "sentence-transformers/all-mpnet-base-v2",
+  "repo_type": "model",
+  "revision": "e8c3b32edf5434bc2275fc9bab85f82640a19130",
+  "endpoint": "https://huggingface.co",
+  "license": "apache-2.0",
+  "listed_utc": "2026-11-20T07:37:13.348304+00:00",
+  "files": [
+    {
+      "name": "1_Pooling/config.json",
+      "size": 190,
+      "blob_id": "4e09f293dfe90bba49f87cfe7996271f07be2666",
+      "lfs_sha256": null
+    },
+    {
+      "name": "README.md",
+      "size": 11612,
+      "blob_id": "1452a960a1189347d079efa950d3c87d5706c0d6",
+      "lfs_sha256": null
+    },
+    {
+      "name": "config.json",
+      "size": 571,
+      "blob_id": "b9fd4298819da011007a6a4ceb728c860914fc88",
+      "lfs_sha256": null
+    },
+    {
+      "name": "config_sentence_transformers.json",
+      "size": 116,
+      "blob_id": "fd1b291129c607e5d49799f87cb219b27f98acdf",
+      "lfs_sha256": null
+    },
+    {
+      "name": "model.safetensors",
+      "size": 437971872,
+      "blob_id": "8a4d902ecd2fe30af6f3ccb0d37b7e280992d8ad",
+      "lfs_sha256": "78c0197b6159d92658e319bc1d72e4c73a9a03dd03815e70e555c5ef05615658"
+    },
+    {
+      "name": "modules.json",
+      "size": 349,
+      "blob_id": "952a9b81c0bfd99800fabf352f69c7ccd46c5e43",
+      "lfs_sha256": null
+    },
+    {
+      "name": "sentence_bert_config.json",
+      "size": 53,
+      "blob_id": "4eb670bb4e7f34e9031acec2b86d39e5c921198e",
+      "lfs_sha256": null
+    },
+    {
+      "name": "special_tokens_map.json",
+      "size": 239,
+      "blob_id": "378d4fa393d5eaccf69c437a20f1cda6ac65c14d",
+      "lfs_sha256": null
+    },
+    {
+      "name": "tokenizer.json",
+      "size": 466021,
+      "blob_id": "7c8e194053bc80e27e19bb2125469e4f289ab2b3",
+      "lfs_sha256": null
+    },
+    {
+      "name": "tokenizer_config.json",
+      "size": 363,
+      "blob_id": "20ae1276042f43d1c80f4f7b7f084a8704592c1d",
+      "lfs_sha256": null
+    },
+    {
+      "name": "vocab.txt",
+      "size": 231536,
+      "blob_id": "1c51ab79a2298a340952d3e6012042a9c84bbe4d",
+      "lfs_sha256": null
+    }
+  ]
+}

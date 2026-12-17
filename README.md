@@ -1,4 +1,14 @@
-# When the right knowledge update ranks first but fails the retrieval threshold
+# Retrieval thresholds and query preprocessing
+
+**[Download the v3 reproduction archive](https://github.com/matkaparka/LLM_Localized_Knowledge_Editing/releases/download/retrieval-audit-v3/Reproduction_ESWA.zip)** · [SHA-256](retrieval_audit/RELEASE.sha256) · [Protocol](retrieval_audit/trial/PLAN.md) · [Source reconstruction](retrieval_audit/trial/rebuild/README.md)
+
+The v3 audit tests whether a retrieval threshold has the same effect after a service removes a known preamble from the search query. The generator sees the full request throughout. Four development and twelve held-out WikiBigEdit streams contain 100 target updates each, with two probes per target and one matched competitor in a 1,200-record index. Each stream also has 1,000 candidate regression questions. The evaluation tracks failures among answers that were correct before retrieval.
+
+For offline replay, extract the linked archive and run `python -B reproduce.py` from its root. The [code directory](retrieval_audit/) includes the protocol, reconstruction maps and analysis scripts. The complete derived records and tables ship in the release asset. The automatically generated source ZIP omits those records. The six earlier discovery streams are separate from the new test streams.
+
+## Earlier retrieval evaluation (v2)
+
+When the right knowledge update ranks first but fails the retrieval threshold
 
 **MPNet ranked the correct update first on 1,440 of 1,440 contextual questions. A cutoff of 0.800 still withheld 342 updates.** Of 320 errors with Qwen3-0.6B-Base, 278 followed rejection. With BGE at 0.790, 62 of 80 errors occurred after the generator received the correct update. See the [error breakdown](analysis/tables/fresh_errors.csv).
 
@@ -13,7 +23,7 @@ The old panels comprise 2,111 and 2,510 previously correct answers respectively.
 
 The **prespecified comparison** used BGE, selected on development streams, and a residual memory with the 0.6B model. Its advantage changed from 5.49 to 9.17 percentage points under contextual wording. The change of +3.68 points did not reach significance in the two-sided paired test (4 of 64 sign assignments, p = 0.0625). The MPNet diagnostic and 7B checks do not supply additional primary tests.
 
-## Reproduce the current study
+### Reproduce the v2 evaluation
 
 [Download the offline archive](https://github.com/matkaparka/LLM_Localized_Knowledge_Editing/releases/download/retrieval-evaluation-v2/retrieval-thresholds-v2.zip) or open [analysis](analysis). From that directory run the following with Python 3.12+ and its standard library.
 
@@ -31,13 +41,13 @@ The replay verifies 21 tables covering 16 historical and eight fresh streams (tw
 | How can I recreate the plots? | From [analysis/figures](analysis/figures) run `python figures.py --tables ../tables` with Matplotlib. [Accuracy gaps](analysis/figures/Fig1.pdf) · [Search changes](analysis/figures/Fig2.pdf) |
 | How do I run new inference? | [Reconstruct six streams](analysis/inference) from [WikiBigEdit](https://huggingface.co/datasets/lukasthede/WikiBigEdit/tree/8ddfff0ada5496ce1f0a4989b7a49dd0546be010) and local weights. The inputs were checked offline. New GPU results may differ. |
 
-The new analysis contains source identifiers, hashes, templates and derived outcomes. It excludes raw model answers and checkpoints. Short answers can sometimes be inferred by testing guesses against a digest. [WikiBigEdit](https://arxiv.org/abs/2503.05683) is credited to Thede et al. and its dataset card gives the [Apache 2.0 license](third_party_licenses/Apache-2.0.txt). See [terms for other materials](LICENSE-DATA.md). AI tools assisted with design, implementation, checks, analysis and documentation.
+The v2 analysis contains source identifiers, hashes, templates and derived outcomes. It excludes raw model answers and checkpoints. Short answers can sometimes be inferred by testing guesses against a digest. [WikiBigEdit](https://arxiv.org/abs/2503.05683) is credited to Thede et al. and its dataset card gives the [Apache 2.0 license](third_party_licenses/Apache-2.0.txt). See [terms for other materials](LICENSE-DATA.md). AI tools assisted with design, implementation, checks, analysis and documentation.
 
 ---
 
 ## Earlier work on localized knowledge editing
 
-The following documentation and experiment directories describe the earlier study. Some historical streams are reused in the current replay. The new 7B evaluation uses Qwen2.5-7B-Instruct for retrieval. The earlier OLMo-2 study covers a separate residual-memory experiment.
+The following documentation and experiment directories describe the earlier study. Some historical streams are reused in the v2 replay. The v2 7B evaluation uses Qwen2.5-7B-Instruct for retrieval. The earlier OLMo-2 study covers a separate residual-memory experiment.
 
 Code, frozen configurations and per-item outcome records for the manuscript
 

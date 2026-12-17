@@ -1,0 +1,26 @@
+{
+  "canonical_payload_sha256": {
+    "D0.json.gz": "7d4c7443e5feaa021fccf672dc98b78f52446b5910664009965fb16906c645e5",
+    "D1.json.gz": "04e68596ecec79d7801fbbe678b773f07ffc87d5017ca9f4dbd52d8dae1aa381",
+    "D2.json.gz": "54b297317eaeb7b993f4b35ef99e953a0b6b31e5692db9e095063b4987e30999",
+    "D3.json.gz": "fdeb368c6662ef273d2c8e0d2b090ac5c273fd17988a38c17ec5bd69405fae31",
+    "T0.json.gz": "b89ff823359ebd2fd7e58e0ed5067b0cad5feba9344098be3c7a564220dbfffe",
+    "T1.json.gz": "a0964c755f78575b86851e33697be7c460a5ff23205cf773a46a9b7470f3d877",
+    "T10.json.gz": "6b5dfc4dd6d4f1f727b0acf40b5f0f2a7d689ee9cacc56a11fc0face29ab093a",
+    "T11.json.gz": "5e37c143f31da1a151d67db2f02c0b6c1cee2edb6fdbd12c55f107503e1f2c31",
+    "T2.json.gz": "75d86aa0075c2c71d2f9a9573aa7b6cba988dce32cf98870a8c4bfbf53060cc0",
+    "T3.json.gz": "60603c4f7edad0c8a18d9654115d4b49bf871e253db0a10e140d61536ac6b01a",
+    "T4.json.gz": "637153eff6af41f9d867205d36cb0f5da1403dc9ada2d0390c66b29ac4c31c68",
+    "T5.json.gz": "02c1702eb9b7369286852b384a73d9e4a0061b7221d4cc4cce8d9092265cf417",
+    "T6.json.gz": "cd21ddc6abde6ef835d1cdfd186c57a4e5d5ab82b425af285be049fc2331cc10",
+    "T7.json.gz": "6cfc337ececa85501116a749eb04067bbb2975b669d815590818b873527b51ce",
+    "T8.json.gz": "237efe867e801390d995ead746352c1b5e18af1d72f3ad0a8481e7500a694c39",
+    "T9.json.gz": "b2e5a6400d5d6b8b7095daa822fb625d30c1ebbdf849768599c1caf37d19e896"
+  },
+  "history_sha256": "6c75d0f86945ea626f04f272e8148371831216475fa5d3e01ef81808b4bf0627",
+  "manifest_sha256": "b0209e26d413173e22fde91d05f12fc44ee69ccdbf1a43e3301266ccd289dcf0",
+  "prior_anchor_ids": 67814,
+  "prior_nonmatching_texts": 3888,
+  "prior_raw_texts": 445587,
+  "selection_sha256": "629084cd38e3c3411b2a8dcb4b868e881725b35346820c43e08c2308924081fc"
+}

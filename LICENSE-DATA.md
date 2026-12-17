@@ -30,3 +30,13 @@ Third-party material keeps its own terms; the CC BY 4.0 grant above does not cov
 - **Registry metadata** (XR-13, and RC-15's registry records): the package identifiers and licence labels from npm, PyPI, crates.io, Hackage,
   Homebrew, NuGet, Packagist and CRAN remain subject to the terms of those registries. The registry-derived question
   texts and the raw snapshots are not included (see [REDACTIONS.md](REDACTIONS.md)).
+
+## Retrieval audit v3
+
+The [v3 audit](retrieval_audit/) and its [reproduction archive](https://github.com/matkaparka/LLM_Localized_Knowledge_Editing/releases/tag/retrieval-audit-v3)
+follow the same terms for original contributions. The Python and shell programs use the [MIT license](LICENSE).
+Original documentation, study configurations, assignment maps and derived measurements use [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/).
+Upstream datasets, models and third-party metadata retain their own terms. See the
+[source and credit notes](retrieval_audit/trial/rebuild/README.md) for the pinned WikiBigEdit release.
+The v3 archive uses row references and answer digests. It omits source questions, generated answer strings and weights.
+Source references resolve against the public dataset, and short answers may be guessed from their hashes.
